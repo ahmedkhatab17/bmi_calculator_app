@@ -13,7 +13,7 @@ This is a simple and modern BMI (Body Mass Index) Calculator app built with Flut
 
 1. **Clone the repository:**
    ```bash
-   git clone <your-repo-url>
+   git clone https://github.com/ahmedkhatab17/bmi_calculator_app
    cd bmi
    ```
 2. **Install dependencies:**
